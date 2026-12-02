@@ -1,0 +1,14 @@
+test_*.py
+__pycache__/
+NOTES.md
+engine_dev.py
+engine_v2.py
+main_v1.py
+screen.py
+ablate.py
+ablate_tuned.py
+gen_data.py
+tune.py
+tune_data.pkl
+tuned.json
+tuned_w.npy
